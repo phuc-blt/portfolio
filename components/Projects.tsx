@@ -2,14 +2,25 @@
 
 const projects = [
   {
+    title: "AI Stock Analyzer",
+    desc: "AI-powered Vietnamese stock analysis platform using 6-agent multi-agent architecture to deliver real-time Buy/Hold/Sell investment recommendations with technical analysis and market sentiment evaluation.",
+    tags: ["Multi-Agent","FastAPI","Next.js","LLM","Financial Analysis"],
+    color: "#10b981",
+    isInternal: false,
+    badge: "AI Finance",
+    img: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=500&q=80",
+    githubLink: "https://github.com/phuc-blt/Stock_Analyzer/",
+    youtubeLink: "https://youtu.be/rZVz10161E4",
+  },
+  {
     title: "Multi-Agent HRM for SaaS",
     desc: "An advanced human resource management system powered by multi-agent architecture for scalable SaaS environments.",
     tags: ["Python","FastAPI","LangChain","WebSockets"],
     color: "#3b82f6",
-    isInternal: true,
-    badge: null,
+    isInternal: false,
+    badge: "Demo Coming Soon",
     img: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=500&q=80",
-    youtubeLink: "https://youtube.com/watch?v=example-hrm-demo",
+    githubLink: "https://github.com/phuc-blt/hiring_cv",
   },
   {
     title: "SIU Admissions Chatbot",
