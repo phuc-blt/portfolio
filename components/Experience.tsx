@@ -2,10 +2,23 @@
 
 const exps = [
   {
+    period:"AUG 2021 — MAY 2026",
+    company:"Cluega",
+    role:"AI Engineer",
+    side:"left",
+    color:"#10b981",
+    bullets:[
+      "Built an AI-powered Customer Data Platform (CDP) integrating conversational AI with cross-channel advertising workflows across TikTok, Facebook",
+      "Developed LLM agent systems with intent detection, Retrieval-Augmented Generation (RAG), Qdrant vector search, and dynamic tool execution via Model Context Protocol (MCP)",
+      "Developed a FastAPI-based AI service supporting OpenRouter models with intelligent routing, SSE streaming, and prompt security controls",
+      "Designed end-to-end AI application workflows spanning Next.js, Python, MCP services, and persistent session management for real-time conversational experiences",
+    ],
+  },
+  {
     period:"MAR 2025 — DEC 2025",
     company:"Reputyze Asia",
     role:"AI Engineer",
-    side:"left",
+    side:"right",
     color:"#3b82f6",
     bullets:[
       "Built internal RAG using LangChain/OpenRouter",
@@ -17,7 +30,7 @@ const exps = [
     period:"MAR 2023 — FEB 2025",
     company:"SIU AI LAB",
     role:"AI Engineer",
-    side:"right",
+    side:"left",
     color:"#06b6d4",
     bullets:[
       "Researched LLMs, fine-tuned with LoRA/RLHF",
